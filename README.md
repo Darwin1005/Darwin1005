@@ -28,7 +28,7 @@
 * 🌐 Experiencia complementaria en desarrollo **web** y **backend**.
 * 🔍 Resolutivo y autodidacta: disfruto investigar, depurar problemas y aprender nuevas herramientas cuando el proyecto lo exige.
 * 🤝 Abierto a colaborar en proyectos de aplicaciones móviles y web.
-* ✉️ **Contacto:** escríbeme por correo electrónico a **pepe@gmail.com**.
+* ✉️ **Contacto:** escríbeme por correo electrónico a **genetixcode10@gmail.com**.
 
 ---
 
